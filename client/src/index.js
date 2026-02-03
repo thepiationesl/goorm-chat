@@ -1,22 +1,22 @@
 import ReactDOM from 'react-dom/client';
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import Main from './pages/main';
-import Chat from './pages/chat';
+import Login from './pages/login';
+import AppPage from './pages/app';
 import { SocketContextProvider } from './contexts/SocketContext';
 
 
-const App = () => {
+const Root = () => {
     return (
         <BrowserRouter>
             <SocketContextProvider>
               <Routes>
-                <Route path="/" element={<Main />} />
-                <Route path="/chat-room/:roomId/:userId" element={<Chat />} />
+                <Route path="/" element={<Login />} />
+                <Route path="/app" element={<AppPage />} />
               </Routes>
             </SocketContextProvider>
         </BrowserRouter>
     )
 }
 
-ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+ReactDOM.createRoot(document.getElementById('root')).render(<Root />);

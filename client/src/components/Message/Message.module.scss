@@ -1,4 +1,10 @@
 .Message {
+    &__name {
+        font-size: 0.75rem;
+        color: #666;
+        margin-bottom: 0.25rem;
+    }
+
     &__my {
         background-color: #8ba5ff;
         border-radius: 1rem 1rem 0rem 1rem;
@@ -9,6 +15,10 @@
             justify-content: flex-end !important;
         }
     }
+
+    &__other__wrapper {
+        justify-content: flex-start !important;
+    }
     
     &__other {
         background-color: #c4c4c4;
@@ -16,5 +26,19 @@
         border-radius: 0rem 1rem 1rem 1rem;
         padding: 0.5rem;
         
+    }
+
+    &__system {
+        justify-content: center !important;
+        color: #8a8a8a;
+        font-size: 0.85rem;
+        font-style: italic;
+    }
+
+    &__action {
+        background-color: #e9ecff;
+        border-radius: 1rem;
+        padding: 0.5rem;
+        font-style: italic;
     }
 }
