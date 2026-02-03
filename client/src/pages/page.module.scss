@@ -1,8 +1,266 @@
 .Page {
     width: 100vw;
     height: 100vh;
-    
     display: flex;
     justify-content: center;
     align-items: center;
+    background: radial-gradient(circle at top, #eef5ff 0%, #c7d7f5 55%, #b1c4e8 100%);
+    font-family: "Tahoma", "MS Sans Serif", "Segoe UI", sans-serif;
+    color: #1d1d1d;
+}
+
+.Window {
+    width: 52rem;
+    background: #f4f5f9;
+    border: 2px solid #4b6aaa;
+    box-shadow: 4px 4px 0 #3f4e74;
+}
+
+.Window__titlebar {
+    background: linear-gradient(90deg, #1f4aa4 0%, #3a6fd8 60%, #5fa5ff 100%);
+    color: #fff;
+    padding: 0.6rem 1rem;
+    font-weight: 600;
+    letter-spacing: 0.05rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.Window__controls {
+    display: flex;
+    gap: 0.35rem;
+}
+
+.Window__button {
+    width: 1rem;
+    height: 1rem;
+    background: #dfe9ff;
+    border: 1px solid #244a96;
+    box-shadow: inset -1px -1px 0 #b4c8f0, inset 1px 1px 0 #ffffff;
+}
+
+.Window__body {
+    padding: 1.5rem;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.Login__panel {
+    flex: 1;
+    background: #ffffff;
+    border: 1px solid #9fb4e3;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.Login__panel__title {
+    font-weight: 600;
+    color: #1c3c86;
+    border-bottom: 1px solid #c4d3f0;
+    padding-bottom: 0.35rem;
+}
+
+.Login__footer {
+    padding: 0 1.5rem 1.5rem;
+    font-size: 0.85rem;
+    color: #6d6d6d;
+}
+
+.RetroButton {
+    background: linear-gradient(180deg, #f6fbff 0%, #d9e6ff 100%);
+    border: 1px solid #4b6aaa;
+    box-shadow: inset -1px -1px 0 #b3c6ed, inset 1px 1px 0 #ffffff;
+    padding: 0.4rem 1rem;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.RetroButton:active {
+    box-shadow: inset 1px 1px 0 #c4d3f0, inset -1px -1px 0 #ffffff;
+}
+
+.Field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.Input {
+    border: 1px solid #7c93cc;
+    padding: 0.4rem 0.6rem;
+    background: #fefeff;
+    box-shadow: inset 1px 1px 0 #dfe8fb;
+}
+
+.AppLayout {
+    width: 70rem;
+    height: 42rem;
+    background: #f4f5f9;
+    border: 2px solid #4b6aaa;
+    box-shadow: 4px 4px 0 #3f4e74;
+    display: grid;
+    grid-template-columns: 16rem 1fr 16rem;
+    grid-template-rows: auto 1fr auto;
+}
+
+.AppHeader {
+    grid-column: 1 / -1;
+    background: linear-gradient(90deg, #1f4aa4 0%, #3a6fd8 60%, #5fa5ff 100%);
+    color: #fff;
+    padding: 0.6rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.AppHeader__title {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.LogoBadge {
+    width: 1.4rem;
+    height: 1.4rem;
+    background: #f4fbff;
+    border: 1px solid #22448c;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    color: #22448c;
+}
+
+.Sidebar {
+    padding: 1rem;
+    border-right: 1px solid #b0c3ea;
+    background: #f9fbff;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.ProfileCard {
+    background: #ffffff;
+    border: 1px solid #9fb4e3;
+    padding: 0.75rem;
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+}
+
+.Avatar {
+    width: 3rem;
+    height: 3rem;
+    background: #e7efff;
+    border: 1px solid #6f8fd0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+.ListBox {
+    background: #ffffff;
+    border: 1px solid #9fb4e3;
+    padding: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    min-height: 8rem;
+}
+
+.ListBox__title {
+    font-weight: 600;
+    color: #1c3c86;
+}
+
+.ListItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.35rem 0.4rem;
+    border: 1px solid transparent;
+    cursor: pointer;
+}
+
+.ListItemActive {
+    border: 1px solid #2f5fd6;
+    background: #e7f0ff;
+}
+
+.ChatPanel {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.ChatHeader {
+    background: #ffffff;
+    border: 1px solid #9fb4e3;
+    padding: 0.6rem 0.75rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ChatHeader__title {
+    font-weight: 600;
+    color: #1c3c86;
+}
+
+.ChatMessages {
+    flex: 1;
+    background: #ffffff;
+    border: 1px solid #9fb4e3;
+    padding: 0.75rem;
+    overflow-y: auto;
+    box-shadow: inset 1px 1px 0 #e7eefb;
+}
+
+.ChatInputRow {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.ChatBubble {
+    margin-bottom: 0.6rem;
+}
+
+.ChatBubble__name {
+    font-size: 0.8rem;
+    color: #2a4b87;
+    margin-bottom: 0.2rem;
+}
+
+.ChatBubble__text {
+    background: #eef3ff;
+    border: 1px solid #c4d3f0;
+    padding: 0.4rem 0.6rem;
+    display: inline-block;
+    max-width: 90%;
+}
+
+.Rightbar {
+    padding: 1rem;
+    border-left: 1px solid #b0c3ea;
+    background: #f9fbff;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.StatusSelect {
+    border: 1px solid #7c93cc;
+    background: #f8fbff;
+    padding: 0.35rem;
+}
+
+.SmallText {
+    font-size: 0.8rem;
+    color: #6d6d6d;
 }
